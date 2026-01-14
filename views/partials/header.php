@@ -16,9 +16,17 @@
 </head>
 
 <body>
+    <!-- Mobile Header Bar -->
+    <div class="mobile-header">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="mobile-header-title">WMS</div>
+    </div>
+
     <div class="dashboard-layout">
         <!-- Sidebar -->
-        <aside class="sidebar">
+        <aside class="sidebar" id="sidebar">
             <div class="sidebar-header">
                 <div class="sidebar-logo">
                     <i class="fas fa-warehouse"></i>
